@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Depth Sonar — ABYSSAL DEEP</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="depthBody">
+
+  <div class="cursor-spotlight" id="spotlight"></div>
+  <div class="ocean-bg" id="oceanStage">
+    <div class="fish swim-1">🐠</div>
+    <div class="fish swim-2">🐟</div>
+    <div class="fish swim-3">🪼</div>
+    <div class="shell float-1">🐚</div>
+  </div>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">🐚 ABYSSAL<span>DEEP</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Dive In</a>
+      <a href="creatures.html">Sea Life & Shells</a>
+      <a href="explore.html" class="active">Depth Sonar</a>
+      <a href="conservation.html">Eco Pledge</a>
+    </nav>
+    <button id="audioToggle" class="audio-btn">🔇 Ocean Audio</button>
+  </header>
+
+  <section class="page-header">
+    <span class="ocean-badge">SUBMARINE TELEMETRY</span>
+    <h1>Interactive Dive Depth Simulator</h1>
+    <p>Slide to descend 4,000 meters—watch light fade and pressure climb in real time.</p>
+  </section>
+
+  <section class="section">
+    <div class="sonar-panel">
+      <div class="sonar-header">
+        <span>Submarine Depth</span>
+        <span class="depth-readout" id="depthReadout">150 m</span>
+      </div>
+
+      <input type="range" id="depthSlider" min="0" max="4000" step="50" value="150" />
+
+      <div class="telemetry-grid">
+        <div class="tele-box">
+          <small>OCEAN ZONE</small>
+          <strong id="zoneName">Sunlight Zone</strong>
+        </div>
+        <div class="tele-box">
+          <small>WATER TEMP</small>
+          <strong id="tempReadout">22 °C</strong>
+        </div>
+        <div class="tele-box">
+          <small>PRESSURE</small>
+          <strong id="pressureReadout">16 ATM</strong>
+        </div>
+      </div>
+
+      <p class="sonar-note" id="sonarNote">
+        ☀️ Bright turquoise waters filled with coral reefs, clownfish, and sunlit sea shells.
+      </p>
+    </div>
+  </section>
+
+  <footer class="seabed-footer">
+    <div class="seabed-decor">🐚 🪸 🦪 🌿 🐚 🦀 🪸 🐚</div>
+    <p>© 2026 ABYSSAL DEEP — Front-End Technologies Showcase</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

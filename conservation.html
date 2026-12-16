@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eco Pledge — ABYSSAL DEEP</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor-spotlight" id="spotlight"></div>
+  <div class="ocean-bg" id="oceanStage">
+    <div class="shell float-1">🐚</div>
+    <div class="shell float-2">🦪</div>
+  </div>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">🐚 ABYSSAL<span>DEEP</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Dive In</a>
+      <a href="creatures.html">Sea Life & Shells</a>
+      <a href="explore.html">Depth Sonar</a>
+      <a href="conservation.html" class="active">Eco Pledge</a>
+    </nav>
+    <button id="audioToggle" class="audio-btn">🔇 Ocean Audio</button>
+  </header>
+
+  <section class="page-header">
+    <span class="ocean-badge">PROTECT OUR COASTS</span>
+    <h1>Ocean Guardian Pledge Wall</h1>
+    <p>Join fellow students in keeping our beaches, shells, and marine habitats plastic-free.</p>
+  </section>
+
+  <section class="section">
+    <div class="pledge-layout">
+      <!-- Pledge Form -->
+      <form id="pledgeForm" class="sonar-panel">
+        <h3 style="margin-bottom: 1rem;">Sign the Conservation Pledge</h3>
+
+        <div class="form-group">
+          <label for="guardianName">Your Name</label>
+          <input type="text" id="guardianName" placeholder="e.g., Abhinaya" required />
+        </div>
+
+        <div class="form-group">
+          <label for="pledgeAction">My Commitment</label>
+          <select id="pledgeAction">
+            <option value="Zero single-use plastics at beaches">Zero single-use plastics at beaches</option>
+            <option value="Leave live shells & coral undisturbed">Leave live shells & coral undisturbed</option>
+            <option value="Join a campus coastal clean-up drive">Join a campus coastal clean-up drive</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-aqua" style="width: 100%; border: none; cursor: pointer;">
+          🌊 Add My Pledge
+        </button>
+      </form>
+
+      <!-- Live Saved Pledges Feed -->
+      <div class="sonar-panel">
+        <div class="sonar-header">
+          <span>Active Ocean Guardians</span>
+          <span class="depth-readout" id="pledgeCount">3</span>
+        </div>
+        <ul id="pledgeList" class="pledge-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="seabed-footer">
+    <div class="seabed-decor">🐚 🪸 🦪 🌿 🐚 🦀 🪸 🐚</div>
+    <p>© 2026 ABYSSAL DEEP — Front-End Technologies Showcase</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

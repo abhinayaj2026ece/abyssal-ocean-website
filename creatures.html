@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sea Life & Shells — ABYSSAL DEEP</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor-spotlight" id="spotlight"></div>
+  <div class="ocean-bg" id="oceanStage">
+    <div class="fish swim-1">🐠</div>
+    <div class="fish swim-3">🪼</div>
+  </div>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">🐚 ABYSSAL<span>DEEP</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Dive In</a>
+      <a href="creatures.html" class="active">Sea Life & Shells</a>
+      <a href="explore.html">Depth Sonar</a>
+      <a href="conservation.html">Eco Pledge</a>
+    </nav>
+    <button id="audioToggle" class="audio-btn">🔇 Ocean Audio</button>
+  </header>
+
+  <section class="page-header">
+    <span class="ocean-badge">MARINE ARCHIVE</span>
+    <h1>Creatures & Coastal Shells</h1>
+    <p>Filter between glowing deep-sea fish, bioluminescent jellies, and sculpted sea shells.</p>
+  </section>
+
+  <section class="section">
+    <div class="filter-tabs">
+      <button class="tab-btn active" data-type="all">All Specimens</button>
+      <button class="tab-btn" data-type="shell">Sea Shells (SVG)</button>
+      <button class="tab-btn" data-type="fish">Reef Fishes</button>
+      <button class="tab-btn" data-type="glow">Bioluminescent</button>
+    </div>
+
+    <div class="card-grid">
+      <!-- Custom SVG Scallop Shell -->
+      <div class="ocean-card specimen" data-type="shell">
+        <svg class="custom-svg" viewBox="0 0 100 90">
+          <path d="M50 82 L15 45 C10 25 30 12 50 12 C70 12 90 25 85 45 Z" fill="none" stroke="#fde68a" stroke-width="3"/>
+          <path d="M50 82 L32 16 M50 82 L50 12 M50 82 L68 16" stroke="#22d3ee" stroke-width="2" opacity="0.7"/>
+          <circle cx="50" cy="78" r="5" fill="#fde68a"/>
+        </svg>
+        <span class="depth-tag">COASTAL SHORE</span>
+        <h3>Golden Scallop Shell</h3>
+        <p>Ribbed fan-shaped shell found along sandy tidal zones, prized for its natural geometric symmetry.</p>
+      </div>
+
+      <!-- Custom SVG Nautilus Spiral Shell -->
+      <div class="ocean-card specimen" data-type="shell">
+        <svg class="custom-svg" viewBox="0 0 100 90">
+          <path d="M50 45 m-30 0 a30 30 0 1 0 60 0 a22 22 0 1 0 -44 0 a14 14 0 1 0 28 0 a6 6 0 1 0 -12 0" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="depth-tag">REEF SLOPE</span>
+        <h3>Chambered Nautilus</h3>
+        <p>Follows a natural logarithmic spiral, regulating internal gas chambers to ascend or dive.</p>
+      </div>
+
+      <div class="ocean-card specimen" data-type="fish">
+        <div class="specimen-emoji">🐠</div>
+        <span class="depth-tag">CORAL GARDENS</span>
+        <h3>Royal Angelfish</h3>
+        <p>Displays electric blue and gold stripes that shimmer under shallow tropical sunbeams.</p>
+      </div>
+
+      <div class="ocean-card specimen" data-type="glow">
+        <div class="specimen-emoji">🪼</div>
+        <span class="depth-tag">MIDNIGHT ZONE</span>
+        <h3>Crystal Moon Jelly</h3>
+        <p>Translucent bells pulsing with cyan bioluminescence to drift effortlessly in dark currents.</p>
+      </div>
+
+      <div class="ocean-card specimen" data-type="fish">
+        <div class="specimen-emoji">🐡</div>
+        <span class="depth-tag">LAGOON REEF</span>
+        <h3>Starry Pufferfish</h3>
+        <p>Glides calmly near seabed rocks and inflates rapidly when startled by predators.</p>
+      </div>
+
+      <div class="ocean-card specimen" data-type="glow">
+        <div class="specimen-emoji">🦑</div>
+        <span class="depth-tag">ABYSSAL PLAIN</span>
+        <h3>Neon Firefly Squid</h3>
+        <p>Emits sapphire light along its tentacles to signal and hunt in the deep ocean night.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="seabed-footer">
+    <div class="seabed-decor">🐚 🪸 🦪 🌿 🐚 🦀 🪸 🐚</div>
+    <p>© 2026 ABYSSAL DEEP — Front-End Technologies Showcase</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

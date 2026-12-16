@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABYSSAL DEEP — Interactive Marine Exploration</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cursor Submarine Flashlight -->
+  <div class="cursor-spotlight" id="spotlight"></div>
+
+  <!-- Animated Ocean Stage -->
+  <div class="ocean-bg" id="oceanStage">
+    <div class="sun-rays"></div>
+    <div class="fish swim-1">🐠</div>
+    <div class="fish swim-2">🐟</div>
+    <div class="fish swim-3">🪼</div>
+    <div class="fish swim-4">🐡</div>
+    <div class="shell float-1">🐚</div>
+    <div class="shell float-2">🦪</div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="index.html" class="brand">🐚 ABYSSAL<span>DEEP</span></a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Dive In</a>
+      <a href="creatures.html">Sea Life & Shells</a>
+      <a href="explore.html">Depth Sonar</a>
+      <a href="conservation.html">Eco Pledge</a>
+    </nav>
+    <button id="audioToggle" class="audio-btn" title="Toggle Ambient Ocean Sound">🔇 Ocean Audio</button>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <span class="ocean-badge">🌊 INTERACTIVE MARINE & COASTAL PLATFORM</span>
+      <h1>Descend Into the <span>Bioluminescent Ocean</span></h1>
+      <p>An interactive digital aquarium and coastal awareness web experience. Move your cursor to shine your submarine spotlight through the deep waters.</p>
+      <div class="hero-btns">
+        <a href="creatures.html" class="btn-aqua">Explore Sea Life & Shells</a>
+        <a href="explore.html" class="btn-glass">Launch Depth Sonar</a>
+      </div>
+    </section>
+
+    <!-- Project Purpose & Educational Value -->
+    <section class="section">
+      <div class="section-title">
+        <h2>Why Explore The Deep?</h2>
+        <p>Bridging marine biology education with interactive front-end engineering.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="ocean-card">
+          <div class="card-icon">🔬</div>
+          <span class="depth-tag">DIGITAL AQUARIUM</span>
+          <h3>Interactive Specimen Guide</h3>
+          <p>Study coastal shells, coral reef inhabitants, and bioluminescent deep-sea species with instant category filtering.</p>
+        </div>
+
+        <div class="ocean-card">
+          <div class="card-icon">🧭</div>
+          <span class="depth-tag">PHYSICS SIMULATOR</span>
+          <h3>Live Pressure & Light Lab</h3>
+          <p>Visualize how hydrostatic pressure rises and sunlight fades as you descend 4,000 meters below sea level.</p>
+        </div>
+
+        <div class="ocean-card">
+          <div class="card-icon">🌱</div>
+          <span class="depth-tag">COASTAL IMPACT</span>
+          <h3>Plastic-Free Ocean Pledge</h3>
+          <p>Empowering students and coastal visitors to commit to cleaner beaches and reef protection.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Custom SVG Coral & Seabed Footer -->
+  <footer class="seabed-footer">
+    <div class="seabed-decor">🐚 🪸 🦪 🌿 🐚 🦀 🪸 🐚</div>
+    <p>© 2026 ABYSSAL DEEP — Front-End Technologies Showcase</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
